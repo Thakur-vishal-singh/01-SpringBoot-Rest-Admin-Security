@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: profile-based-order-api
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+# fallback default port
+server:
+  port: 8081

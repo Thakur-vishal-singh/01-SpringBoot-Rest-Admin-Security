@@ -1,0 +1,50 @@
+#spring:
+#  application:
+#    name: 1-SB-Rest-Crud
+#  main:
+#    banner-mode: off
+#  datasource:
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    url: jdbc:mysql://localhost:3306/test
+#    username: root
+#    password: root
+#  jpa:
+#    database-platform: org.hibernate.dialect.MySQL8Dialect
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#    hibernate:
+#      ddl-auto: update
+#
+#server:
+#  port: 8081
+spring:
+  application:
+    name: 1-SB-Security-FirstExample
+  main:
+    banner-mode: off
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/test
+    username: root
+    password: root
+  
+  jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    
+
+server:
+  port: 8081 
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG

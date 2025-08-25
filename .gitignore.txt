@@ -1,0 +1,21 @@
+# Eclipse
+.metadata/
+*.log
+
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Other Eclipse plugin stuff
+.settings/
